@@ -1,3 +1,4 @@
+// Purpose of prototype: Test buzzer with ESP32 onboard BOOT button
 
 #include <Arduino.h>
 
