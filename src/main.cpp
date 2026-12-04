@@ -14,6 +14,7 @@ void setup() {
 
     digitalWrite(BUZZER_PIN, LOW);
 
+    //serial confirmation for debugging
     Serial.println("Buzzer prototype ready");
 }
 
